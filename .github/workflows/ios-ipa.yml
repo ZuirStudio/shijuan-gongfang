@@ -20,14 +20,6 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v4
 
-      - name: App icon
-        continue-on-error: true
-        run: |
-          mkdir -p ios/ShijuanGongfang/Assets.xcassets/AppIcon.appiconset
-          curl -fsSL "https://aka.doubaocdn.com/s/3J2cf4dF6Z" -o ios/ShijuanGongfang/Assets.xcassets/AppIcon.appiconset/icon-1024.png
-          file ios/ShijuanGongfang/Assets.xcassets/AppIcon.appiconset/icon-1024.png
-          ls -l ios/ShijuanGongfang/Assets.xcassets/AppIcon.appiconset
-
       - name: Show toolchain
         id: toolchain
         continue-on-error: true
